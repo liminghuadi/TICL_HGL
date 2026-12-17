@@ -2,7 +2,6 @@
 
 **Integrating Tabular In-Context Learning and Heterogeneous Graph Learning for Multi-Omics Classification**
 
-[Chinese version](README_zh-CN.md)
 
 TICL-HGL classifies samples using mRNA expression, DNA methylation (DNAm), and miRNA profiles. A frozen tabular model generates a class probability vector for each omics view. These probabilities modulate sample features before graph convolution and contribute directly to the final prediction.
 
